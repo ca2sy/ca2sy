@@ -2,13 +2,13 @@
   <img src="assets/banner.svg" alt="Rafaela Sousa Costa, desenvolvedora full stack" width="100%">
 </p>
 
-## Oi, eu sou a Rafaela
+## Rafaela Costa
 
 Estudante de Engenharia de Software (6º período) no iCEV, em Teresina, PI. Desenvolvo sistemas full stack, competi em maratonas de programação e pesquiso IA aplicada na liga acadêmica da faculdade.
 
 ### Agora
 
-- **Estágio na SEPLAN:** desenvolvo um toolkit web para servidores públicos entenderem processos de aquisições e um sistema de monitoramento dessas aquisições (Next.js + Django).
+- **Estágio na SEPLAN:** Desenvolvo sistemas e sites utilizando Django e Next.js para a Secretaria do Planejamento do Piauí, como estagiária de tecnologia.
 - **Papagaiando:** evoluindo, desde 2025, um aplicativo de comunicação para pessoas autistas, criado em um projeto de extensão.
 - **Liga Acadêmica de Engenharia de Software Aplicada:** pesquisa sobre uso de IA na adaptação de provas.
 

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 280" role="img" aria-label="Rafaela Sousa Costa, desenvolvedora full stack">
+  <rect width="1000" height="280" fill="#FFF4E0"/>
+  <rect x="0" y="0" width="334" height="18" fill="#3B2218"/>
+  <rect x="333" y="0" width="334" height="18" fill="#F3DFA8"/>
+  <rect x="666" y="0" width="334" height="18" fill="#F4799B"/>
+  <rect x="60" y="62" width="150" height="46" fill="#3B2218"/>
+  <text x="135" y="94" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="24" font-weight="700" fill="#FFF4E0">ca2sy_</text>
+  <text x="60" y="187" font-family="Space Grotesk, Helvetica, Arial, sans-serif" font-size="68" font-weight="700" letter-spacing="-2" fill="#3B2218">Rafaela Sousa Costa</text>
+  <text x="62" y="238" font-family="JetBrains Mono, Consolas, monospace" font-size="26" fill="#3B2218">Desenvolvedora full stack · Engenharia de Software</text>
+  <g transform="rotate(-3 840 90)">
+    <rect x="722" y="68" width="236" height="52" fill="#3B2218"/>
+    <rect x="714" y="60" width="236" height="52" fill="#F4799B" stroke="#3B2218" stroke-width="4"/>
+    <text x="832" y="94" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="20" font-weight="700" fill="#3B2218">iCEV · Teresina, PI</text>
+  </g>
+</svg>

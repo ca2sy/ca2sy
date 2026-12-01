@@ -15,8 +15,8 @@ Estudante de Engenharia de Software (6º período) no iCEV, em Teresina, PI. Des
 ### Destaques
 
 - 🥉 **3º lugar** na Maratona de Programação ICPC, etapa de Teresina (2026), em C++, pela equipe Clube da Luta.
-- 📄 **Artigo publicado e apresentado** no congresso DNT (2026): “Explorando Soluções de Comunicação Aumentativa e Alternativa para o TEA”.
-- 🎓 **Monitora acadêmica** de Engenharia de Software e Programação Orientada a Objetos, certificada pela instituição.
+- 📄 **Artigo publicado e apresentado** no congresso DNT (2026): “Explorando Soluções de Comunicação Aumentativa e Alternativa para o TEA”, premiado como terceiro melhor artigo no congresso.
+- 🎓 **Monitora acadêmica** de Engenharia de Software e Programação Orientada a Objetos, ministrando aulas do conteúdo para calouros. Certificada pela instituição.
 
 ### Stack
 
@@ -32,7 +32,9 @@ Estudante de Engenharia de Software (6º período) no iCEV, em Teresina, PI. Des
 
 ### Projeto em destaque
 
-**[Papagaiando](https://github.com/ca2sy/papagaiando-backend-java)**: aplicativo de comunicação para pessoas autistas, com React, Spring Boot e Supabase. Do projeto saiu o artigo apresentado no congresso DNT.
+**[Back Papagaiando](https://github.com/ca2sy/Back-Node-Papagaiando)**: Backend do aplicativo de comunicação para pessoas autistas. Inicialmente foi construído com Springboot em Java, mas atualmente utiliza Node. Do projeto saiu o artigo apresentado no congresso DNT.
+**[Back Papagaiando Java](https://github.com/ca2sy/papagaiando-backend-java)**: Backend antigo do Papagaiando, usa Java e Springboot.
+**[Front Papagaiando](https://github.com/ca2sy/papagaiando-backend-java)**: Front do aplicativo de comunicação para pessoas autistas, com React e Tailwind.
 
 ### Contato
 

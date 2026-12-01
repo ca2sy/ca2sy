@@ -10,7 +10,7 @@ Estudante de Engenharia de Software (6º período) no iCEV, em Teresina, PI. Des
 
 - **Estágio na SEPLAN:** Desenvolvo sistemas e sites utilizando Django e Next.js para a Secretaria do Planejamento do Piauí, como estagiária de tecnologia.
 - **Papagaiando:** evoluindo, desde 2025, um aplicativo de comunicação para pessoas autistas, criado em um projeto de extensão.
-- **Liga Acadêmica de Engenharia de Software Aplicada:** pesquisa sobre uso de IA na adaptação de provas.
+- **Pesquisa científica**: IA na construção de Bosses de jogos. 
 
 ### Destaques
 

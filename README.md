@@ -32,9 +32,9 @@ Estudante de Engenharia de Software (6º período) no iCEV, em Teresina, PI. Des
 
 ### Projeto em destaque
 
-**[Back Papagaiando](https://github.com/ca2sy/Back-Node-Papagaiando)**: Backend do aplicativo de comunicação para pessoas autistas. Inicialmente foi construído com Springboot em Java, mas atualmente utiliza Node. Do projeto saiu o artigo apresentado no congresso DNT.
-**[Back Papagaiando Java](https://github.com/ca2sy/papagaiando-backend-java)**: Backend antigo do Papagaiando, usa Java e Springboot.
-**[Front Papagaiando](https://github.com/ca2sy/papagaiando-backend-java)**: Front do aplicativo de comunicação para pessoas autistas, com React e Tailwind.
+- **[Back Papagaiando](https://github.com/ca2sy/Back-Node-Papagaiando)**: Backend do aplicativo de comunicação para pessoas autistas. Inicialmente foi construído com Springboot em Java, mas atualmente utiliza Node. Do projeto saiu o artigo apresentado no congresso DNT.
+- **[Back Papagaiando Java](https://github.com/ca2sy/papagaiando-backend-java)**: Backend antigo do Papagaiando, usa Java e Springboot.
+- **[Front Papagaiando](https://github.com/ca2sy/papagaiando-backend-java)**: Front do aplicativo de comunicação para pessoas autistas, com React e Tailwind.
 
 ### Contato
 
